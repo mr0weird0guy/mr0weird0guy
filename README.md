@@ -40,10 +40,6 @@
 
 
 ## 📈 GitHub Stats
-![Rohan Agarwal's Github stats](https://github-readme-stats.vercel.app/api?username=mr0weird0guy&count_private=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mr0weird0guy&layout=compact&show_icons=true&theme=tokyonight)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mr0weird0guy&theme=tokyonight)
 
 <h3 align="left"> 🤳🏼 Connect: </h3>
