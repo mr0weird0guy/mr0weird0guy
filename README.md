@@ -43,6 +43,6 @@
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mr0weird0guy&theme=tokyonight)
 
 <h3 align="left"> 🤳🏼 Connect: </h3>
-<a href="https://linkedin.com/in/rohan-asar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohan-developer" height="30" width="40" /></a>
-<a href="https://instagram.com/mr._weird_guy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mr._weird_guy" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/rohan-asar" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohan-developer" height="30" width="40" /></a>
+<a href="https://instagram.com/mr._weird_guy" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mr._weird_guy" height="30" width="40" /></a>
 </p>
